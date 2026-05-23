@@ -39,7 +39,7 @@ const projects: Project[] = [
     tech: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],
     gradient: "from-emerald-500 via-teal-600 to-cyan-600",
     number: "02",
-    liveLink: "https://carenest-health.my.id/",
+    liveLink: "https://carenest-health-pi.vercel.app/",
     githubLink: "https://github.com/fatimaazzahra10028-arch/carenest-health",
     image: "/momscare.png", 
   },
